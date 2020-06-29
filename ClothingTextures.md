@@ -49,3 +49,7 @@ Save the file. Now you can edit this png file in your picture editing software o
 ### How can I save as a .paa file?
 
 Follow the steps from above section. Instead of saving as a png file save as a .paa file and select 'Textures' option for 'Save as type'.
+
+## I have made my mod, how to I pack it?
+
+By now you should have a mod that is ready for packing. You should already have read the page on pboProject or Addon Builder depending on which tool you decide to use. Refer to those pages for packing instrcutions.
