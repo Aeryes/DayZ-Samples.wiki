@@ -52,4 +52,4 @@ Follow the steps from above section. Instead of saving as a png file save as a .
 
 ## I have made my mod, how to I pack it?
 
-By now you should have a mod that is ready for packing. You should already have read the page on pboProject or Addon Builder depending on which tool you decide to use. Refer to those pages for packing instrcutions.
+By now you should have a mod that is ready for packing. You should already have read the page on [pboProject](https://github.com/Aeryes/DayZ-Samples/wiki/pboProject) or [Addon builder](https://github.com/Aeryes/DayZ-Samples/wiki/AddonBuilder) depending on which tool you decide to use. Refer to those pages for packing instrcutions.
