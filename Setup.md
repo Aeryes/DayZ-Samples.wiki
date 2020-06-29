@@ -41,5 +41,12 @@ In this step you will set up your pdrive so that you can extract the games data 
 
 ![](https://i.imgur.com/Jb7Wv9k.jpg)
 
+## Step 4:
+The samples in this repo will be using Blender 3D. To download Blender 3D you can either:
+- Download on Steam
+- Download from the official [Blender 3D](https://www.blender.org/download/) website
+
+Install the software to your desired location for later use.
+
 Once you have followed these steps you will have a working environment for DayZ modding.
 
