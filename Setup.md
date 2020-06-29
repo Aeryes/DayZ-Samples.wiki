@@ -23,8 +23,8 @@ follow the steps below.
 ### NOTE: MIKERO TOOLS ARE A PAID SOFTWARE, IF YOU DO OT WISH TO PAY TO USE THEM THEN USE ADDON BUILDER. 
 
 - Click on the following link to be taken to the location to buy [Mikero Tools](https://mikero.bytex.digital/). 
-- Follow the instrcutions on the site and once paid for, download the tools to your desired location. 
-- Search pboProject in windows and add a link to your hotbar or whatever way you prefer for ease of access.
+- Follow the instructions on the site and once paid for, download the tools to your desired location. 
+- Search pboProject in windows and add a link to your hot bar or whatever way you prefer for ease of access.
 
 ## Step 3:
 In this step you will set up your pdrive so that you can extract the games data and start the process of making your first mod.
