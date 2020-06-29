@@ -28,7 +28,7 @@ follow the steps below.
 
 ## Step 3:
 In this step you will set up your pdrive so that you can extract the games data and start the process of making your first mod.
-- Create a folder on a drive that you own that contains a good amount of free space, I recommend 10+GB.
+- Create a folder on a drive that you own that contains a good amount of free space, I recommend 10+GB. Call it 'pdrive'.
 - Open up DayZ tools in Steam. The following window should open:
 
 ![](https://i.imgur.com/8GqyCPv.jpg)
